@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 results/tmp/
 .venv/
+.local/
+# Ancillary file from arXiv 2005.06735: no explicit licence for redistribution; fetch it (see docs/SETUP.md)
+data/arxiv_2005.06735/
