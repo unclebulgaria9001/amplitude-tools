@@ -1,0 +1,282 @@
+{
+ "command": "python src/run_hexagon.py --space first_entry --max-weight 8 --budget-seconds 300",
+ "started_utc": "2026-12-27T01:22:55Z",
+ "machine": {
+  "cpu": "AMD Ryzen 9 270 w/ Radeon 780M Graphics",
+  "logical_cpus": 16,
+  "ram_gb": 15.3,
+  "os": "Windows 10 (10.0.26300)",
+  "python": "3.11.9",
+  "implementation": "CPython"
+ },
+ "pass_mark_source": "arXiv:2005.06735, Table 1 (symbol level), rows 'First entry', 'Steinmann', 'Ext. Stein.'",
+ "conditions": "derived",
+ "primes": [
+  2147483647,
+  1073741827
+ ],
+ "spaces": {
+  "first_entry": {
+   "per_prime": {
+    "2147483647": {
+     "rows": [
+      {
+       "weight": 0,
+       "dimension": 1,
+       "seconds": 0.0,
+       "peak_memory_mb": 59.4,
+       "unknowns": null,
+       "equations": null,
+       "equation_nonzeros": null,
+       "basis_nonzeros": null
+      },
+      {
+       "weight": 1,
+       "dimension": 3,
+       "seconds": 0.003,
+       "peak_memory_mb": 59.4,
+       "unknowns": 9,
+       "equations": 6,
+       "equation_nonzeros": null,
+       "basis_nonzeros": null
+      },
+      {
+       "weight": 2,
+       "dimension": 9,
+       "seconds": 0.0,
+       "peak_memory_mb": 59.4,
+       "unknowns": 27,
+       "equations": 18,
+       "equation_nonzeros": 24,
+       "basis_nonzeros": 15
+      },
+      {
+       "weight": 3,
+       "dimension": 26,
+       "seconds": 0.0,
+       "peak_memory_mb": 59.4,
+       "unknowns": 81,
+       "equations": 75,
+       "equation_nonzeros": 170,
+       "basis_nonzeros": 72
+      },
+      {
+       "weight": 4,
+       "dimension": 75,
+       "seconds": 0.002,
+       "peak_memory_mb": 59.4,
+       "unknowns": 234,
+       "equations": 220,
+       "equation_nonzeros": 911,
+       "basis_nonzeros": 405
+      },
+      {
+       "weight": 5,
+       "dimension": 218,
+       "seconds": 0.018,
+       "peak_memory_mb": 60.4,
+       "unknowns": 675,
+       "equations": 656,
+       "equation_nonzeros": 5789,
+       "basis_nonzeros": 2854
+      },
+      {
+       "weight": 6,
+       "dimension": 643,
+       "seconds": 0.599,
+       "peak_memory_mb": 73.1,
+       "unknowns": 1962,
+       "equations": 1924,
+       "equation_nonzeros": 43012,
+       "basis_nonzeros": 25893
+      },
+      {
+       "weight": 7,
+       "dimension": 1929,
+       "seconds": 106.712,
+       "peak_memory_mb": 235.6,
+       "unknowns": 5787,
+       "equations": 5636,
+       "equation_nonzeros": 397819,
+       "basis_nonzeros": 262787
+      }
+     ],
+     "stopped": "time budget: weight 8 predicted to take about 19026 s, past the budget",
+     "conditions_seconds": 1.053
+    },
+    "1073741827": {
+     "rows": [
+      {
+       "weight": 0,
+       "dimension": 1,
+       "seconds": 0.0,
+       "peak_memory_mb": 235.6,
+       "unknowns": null,
+       "equations": null,
+       "equation_nonzeros": null,
+       "basis_nonzeros": null
+      },
+      {
+       "weight": 1,
+       "dimension": 3,
+       "seconds": 0.0,
+       "peak_memory_mb": 235.6,
+       "unknowns": 9,
+       "equations": 6,
+       "equation_nonzeros": null,
+       "basis_nonzeros": null
+      },
+      {
+       "weight": 2,
+       "dimension": 9,
+       "seconds": 0.0,
+       "peak_memory_mb": 235.6,
+       "unknowns": 27,
+       "equations": 18,
+       "equation_nonzeros": 24,
+       "basis_nonzeros": 15
+      },
+      {
+       "weight": 3,
+       "dimension": 26,
+       "seconds": 0.001,
+       "peak_memory_mb": 235.6,
+       "unknowns": 81,
+       "equations": 75,
+       "equation_nonzeros": 170,
+       "basis_nonzeros": 72
+      },
+      {
+       "weight": 4,
+       "dimension": 75,
+       "seconds": 0.003,
+       "peak_memory_mb": 235.6,
+       "unknowns": 234,
+       "equations": 220,
+       "equation_nonzeros": 911,
+       "basis_nonzeros": 405
+      },
+      {
+       "weight": 5,
+       "dimension": 218,
+       "seconds": 0.031,
+       "peak_memory_mb": 235.6,
+       "unknowns": 675,
+       "equations": 656,
+       "equation_nonzeros": 5789,
+       "basis_nonzeros": 2854
+      },
+      {
+       "weight": 6,
+       "dimension": 643,
+       "seconds": 0.966,
+       "peak_memory_mb": 235.6,
+       "unknowns": 1962,
+       "equations": 1924,
+       "equation_nonzeros": 43012,
+       "basis_nonzeros": 25893
+      },
+      {
+       "weight": 7,
+       "dimension": 1929,
+       "seconds": 97.699,
+       "peak_memory_mb": 235.8,
+       "unknowns": 5787,
+       "equations": 5636,
+       "equation_nonzeros": 397819,
+       "basis_nonzeros": 262787
+      }
+     ],
+     "stopped": "reached --max-weight 7",
+     "conditions_seconds": 0.273
+    }
+   },
+   "comparison": [
+    {
+     "weight": 0,
+     "dims": [
+      1,
+      1
+     ],
+     "published": 1,
+     "primes_agree": true,
+     "matches_published": true
+    },
+    {
+     "weight": 1,
+     "dims": [
+      3,
+      3
+     ],
+     "published": 3,
+     "primes_agree": true,
+     "matches_published": true
+    },
+    {
+     "weight": 2,
+     "dims": [
+      9,
+      9
+     ],
+     "published": 9,
+     "primes_agree": true,
+     "matches_published": true
+    },
+    {
+     "weight": 3,
+     "dims": [
+      26,
+      26
+     ],
+     "published": 26,
+     "primes_agree": true,
+     "matches_published": true
+    },
+    {
+     "weight": 4,
+     "dims": [
+      75,
+      75
+     ],
+     "published": 75,
+     "primes_agree": true,
+     "matches_published": true
+    },
+    {
+     "weight": 5,
+     "dims": [
+      218,
+      218
+     ],
+     "published": 218,
+     "primes_agree": true,
+     "matches_published": true
+    },
+    {
+     "weight": 6,
+     "dims": [
+      643,
+      643
+     ],
+     "published": 643,
+     "primes_agree": true,
+     "matches_published": true
+    },
+    {
+     "weight": 7,
+     "dims": [
+      1929,
+      1929
+     ],
+     "published": 1929,
+     "primes_agree": true,
+     "matches_published": true
+    }
+   ],
+   "weight_reached": 7
+  }
+ },
+ "total_seconds": 207.46,
+ "final_peak_memory_mb": 235.8,
+ "all_pass": true
+}
