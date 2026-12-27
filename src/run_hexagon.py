@@ -189,7 +189,7 @@ def render_markdown(r) -> str:
     for space, s in r["spaces"].items():
         out += [f"## {space.replace('_', ' ')}", "",
                 "| Weight | Count, prime 1 | Count, prime 2 | Published | Match | "
-                "Time, prime 1 (s) | Time, prime 2 (s) | Peak memory so far (MB) | Unknowns | Equations |",
+                "Time, prime 1 (s) | Time, prime 2 (s) | Peak memory so far, prime 1 (MB) | Unknowns | Equations |",
                 "|---|---|---|---|---|---|---|---|---|---|"]
         p1, p2 = [s["per_prime"][str(p)]["rows"] for p in r["primes"]]
         for c in s["comparison"]:
@@ -197,7 +197,7 @@ def render_markdown(r) -> str:
             out.append(f"| {w} | {c['dims'][0]} | {c['dims'][1]} | "
                        f"{c['published'] if c['published'] is not None else '? (not published)'} | "
                        f"{'yes' if c['matches_published'] else ('no' if c['published'] is not None else '-')} | "
-                       f"{p1[w]['seconds']} | {p2[w]['seconds']} | {max(p1[w]['peak_memory_mb'], p2[w]['peak_memory_mb'])} | "
+                       f"{p1[w]['seconds']} | {p2[w]['seconds']} | {p1[w]['peak_memory_mb']} | "
                        f"{p1[w]['unknowns'] if p1[w]['unknowns'] is not None else '-'} | "
                        f"{p1[w]['equations'] if p1[w]['equations'] is not None else '-'} |")
         out.append("")
@@ -206,8 +206,9 @@ def render_markdown(r) -> str:
             out.append(f"- Prime {p}: stopped because: {pp['stopped']}; "
                        f"working out the conditions took {pp['conditions_seconds']} s")
         out.append("")
-    out.append("Peak memory is the whole process's peak so far (it never goes down), "
-               "read after each weight.")
+    out.append("Peak memory is the whole process's peak so far (it never goes down), read after "
+               "each weight of the prime-1 build. It includes Python itself and everything built "
+               "earlier in the same run, so run one space at a time for a clean figure.")
     return "\n".join(out) + "\n"
 
 
