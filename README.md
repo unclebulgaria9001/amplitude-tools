@@ -30,6 +30,15 @@ This project aims to make that step open, tested and fast.
 | `results/` | Timings and counts, with the command that made them |
 | `third_party/` | Other people's open-source code, each under its own licence (not committed; see `docs/SETUP.md`) |
 
+## Run it
+
+See `docs/SETUP.md` first (one data file has to be fetched). Then, from the repository root:
+
+- `python tests/run_known_answers.py` (or `python -m pytest tests`): the quick known-answer tests, a few seconds.
+- `python src/run_hexagon.py --space extended_steinmann --max-weight 8`: a timed run that writes a results file to `results/`.
+
+What the first builder does and does not reproduce is in `docs/NOTES-first-builder.md`. Plain meanings of the terms are in `docs/GLOSSARY.md`.
+
 ## Sources and credit
 
 Every outside paper, data file and program used is listed in `SOURCES.md` with its link and licence.
