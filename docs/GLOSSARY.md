@@ -2,6 +2,14 @@
 
 Plain meanings of the words used in this project. One or two sentences each, with a tiny example where it helps.
 
+## The picture
+
+![How the builder grows the list of allowed words: nine letters make words, three rules decide what is allowed, and the builder adds one letter at a time](img/how-the-builder-works.svg)
+
+In words: nine letters make words. Three rules decide which combinations of words are allowed. The builder takes the allowed list for one word length, adds one letter on the end, keeps what passes the rules, and repeats. The counts it gets match the published table.
+
+## The words
+
 **Letter.** One of a small fixed set of building blocks. For six-particle scattering (the "hexagon") there are nine letters, written a, b, c, m_u, m_v, m_w, y_u, y_v, y_w. Each is a formula in the collision's measurements (its angles and energies), but for building spaces we mostly treat them as labels.
 
 **Alphabet.** The full set of letters. Here: those nine.
